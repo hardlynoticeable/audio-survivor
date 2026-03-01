@@ -321,8 +321,8 @@ export class Game {
             this.ctx.translate(shakeX, shakeY);
         }
 
-        // Clear with slight trail effect
-        this.ctx.fillStyle = 'rgba(17, 17, 17, 0.3)';
+        // Clear the screen completely to prevent ghosting
+        this.ctx.fillStyle = '#111';
         this.ctx.fillRect(0, 0, this.width, this.height);
 
         // Draw Particles
